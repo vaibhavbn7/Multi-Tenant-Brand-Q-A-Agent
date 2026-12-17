@@ -1,0 +1,25 @@
+# Backend
+fastapi
+uvicorn[standard]
+
+# LangChain and LangGraph
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langgraph
+
+# Google Gemini
+langchain-google-genai
+
+# Vector Database
+chromadb
+langchain-chroma
+
+# Document Processing
+beautifulsoup4
+httpx
+
+# Configuration and Validation
+python-dotenv
+pydantic-settings
